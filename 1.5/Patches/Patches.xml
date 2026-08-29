@@ -1,10 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-	<Operation Class="PatchOperationFindMod">
-		<mods>
-			<li>Vanilla Weapons Expanded - Non-Lethal</li>
-		</mods>
-		<match Class="PatchOperationSequence">
+		<Operation Class="PatchOperationSequence">
 			<operations>
 		        <li Class="PatchOperationReplace">
 		            <xpath>/Defs/ThingDef[defName = "VWE_Gun_Taser"]/verbs/li/range</xpath>
@@ -31,9 +27,9 @@
 		            </value>
 		        </li>
 		        <li Class="PatchOperationReplace">
-		            <xpath>/Defs/ThingDef[defName = "VWE_Bullet_RubberPistol"]/projectile/damageAmountBase</xpath>
+		            <xpath>/Defs/ThingDef[defName = "VWE_Gun_RubberBulletPistol"]/statBases/RangedWeapon_Cooldown</xpath>
 		            <value>
-                    	<damageAmountBase>8</damageAmountBase>
+                    	<RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
 		            </value>
 		        </li>
 		        <li Class="PatchOperationReplace">
@@ -79,6 +75,5 @@
 		            </value>
 		        </li>
 			</operations>
-		</match>
 	</Operation>
 </Patch>

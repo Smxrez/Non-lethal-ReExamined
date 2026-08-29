@@ -35,13 +35,18 @@
       </skillRequirements>
       <displayPriority>430</displayPriority>
     </recipeMaker>
+		<techLevel>Industrial</techLevel>
+		<weaponTags Inherit="False">
+			<li>NonLethal</li>
+		</weaponTags>
+		<generateCommonality>0.1</generateCommonality>
     <verbs>
       <li>
         <verbClass>Verb_Shoot</verbClass>
         <hasStandardCommand>true</hasStandardCommand>
         <defaultProjectile>VWE_Bullet_RubberPistol</defaultProjectile>
-        <burstShotCount>4</burstShotCount>
-		<ticksBetweenBurstShots>0.15</ticksBetweenBurstShots>        
+        <burstShotCount>5</burstShotCount>
+		<ticksBetweenBurstShots>1</ticksBetweenBurstShots>        
         <warmupTime>0.15</warmupTime>
         <range>13.9</range>
         <soundCast>Shot_Shotgun</soundCast>

@@ -18,7 +18,7 @@
         <offset>(0,0,-0.05)</offset>
       </shadowData>
     </graphicData>   
-    <uiIconPath>GasTurretIcon</uiIconPath>
+    <uiIconPath>RE_GasTurretIcon</uiIconPath>
     <uiIconScale>1.25</uiIconScale>
     <uiIconOffset>0,0.05</uiIconOffset>
     <minifiedDef>MinifiedThing</minifiedDef>
@@ -84,9 +84,9 @@
     <building>
       <ai_combatDangerous>true</ai_combatDangerous>
       <turretGunDef>Gun_TearTurret</turretGunDef>
-      <turretBurstCooldownTime>8</turretBurstCooldownTime>
+      <turretBurstCooldownTime>10</turretBurstCooldownTime>
       <turretTopDrawSize>1.5</turretTopDrawSize>
-	    <turretTopOffset>(0, 0.125)</turretTopOffset>
+      <turretTopOffset>(0, 0.05)</turretTopOffset>
     </building>
     <placeWorkers>
       <li>PlaceWorker_TurretTop</li>
@@ -104,7 +104,7 @@
     <label>tear gas turret launcher</label>
     <description>A simple automatic gun made to be mounted on a turret.</description>
     <graphicData>
-      <texPath>GasTurret</texPath>
+      <texPath>RE_GasTurret</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <statBases>
@@ -112,9 +112,9 @@
       <AccuracyShort>0.80</AccuracyShort>
       <AccuracyMedium>0.75</AccuracyMedium>
       <AccuracyLong>0.70</AccuracyLong>
-      <RangedWeapon_Cooldown>8</RangedWeapon_Cooldown>
+      <RangedWeapon_Cooldown>10</RangedWeapon_Cooldown>
       <DeteriorationRate>0</DeteriorationRate>
-      <Mass>5</Mass>
+      <Mass>40</Mass>
       <Flammability>0</Flammability>
     </statBases>
     <verbs>
@@ -145,8 +145,8 @@
 			<damageDef>VWENL_TearGas</damageDef>
 			<!-- ARL_ToxicGas -->
 			<speed>20</speed>
-			<explosionRadius>3.9</explosionRadius>
-			<flyOverhead>true</flyOverhead>
+			<explosionRadius>2.9</explosionRadius>
+			<flyOverhead>false</flyOverhead>
 			<soundExplode>DispensePaste</soundExplode>
 			<postExplosionSpawnThingDef>VWENL_TearGasCloud</postExplosionSpawnThingDef>
 			<!-- ARL_ToxicGasCloud -->

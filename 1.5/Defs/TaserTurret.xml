@@ -117,7 +117,7 @@
       </li>
     </verbs>
   </ThingDef>
-  <ThingDef ParentName="VWENL_Bullet_TaserGeneric" Class="VanillaWeaponsExpandedLaser.LaserBeamDef">
+  <ThingDef ParentName="VWENL_Bullet_TaserGeneric" Class="VEF.Weapons.LaserBeamDef">
     <defName>TaserTurretBullet</defName>
     <label>taser shot</label>
     <description>A high-voltage taser shot.</description>

@@ -27,9 +27,9 @@
 		            </value>
 		        </li>
 		        <li Class="PatchOperationReplace">
-		            <xpath>/Defs/ThingDef[defName = "VWE_Bullet_RubberPistol"]/projectile/damageAmountBase</xpath>
+		            <xpath>/Defs/ThingDef[defName = "VWE_Gun_RubberBulletPistol"]/statBases/RangedWeapon_Cooldown</xpath>
 		            <value>
-                    	<damageAmountBase>8</damageAmountBase>
+                    	<RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
 		            </value>
 		        </li>
 		        <li Class="PatchOperationReplace">

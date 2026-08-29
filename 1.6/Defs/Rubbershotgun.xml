@@ -5,7 +5,7 @@
     <description>An ancient design of shotgun that emits a tight-packed spray of pellets. Deadly, but short range.</description>
     <possessionCount>1</possessionCount>
     <graphicData>
-      <texPath>RubberShotgun</texPath>
+      <texPath>RE_RubberShotgun</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <soundInteract>Interact_Shotgun</soundInteract>
@@ -45,8 +45,8 @@
         <verbClass>Verb_Shoot</verbClass>
         <hasStandardCommand>true</hasStandardCommand>
         <defaultProjectile>VWE_Bullet_RubberPistol</defaultProjectile>
-        <burstShotCount>4</burstShotCount>
-		<ticksBetweenBurstShots>0.15</ticksBetweenBurstShots>        
+        <burstShotCount>5</burstShotCount>
+		<ticksBetweenBurstShots>1</ticksBetweenBurstShots>        
         <warmupTime>0.15</warmupTime>
         <range>13.9</range>
         <soundCast>Shot_Shotgun</soundCast>

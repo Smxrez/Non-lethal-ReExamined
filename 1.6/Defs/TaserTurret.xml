@@ -6,7 +6,7 @@
     <thingClass>Building_TurretGun</thingClass>
     <drawerType>MapMeshAndRealTime</drawerType>
     <graphicData>
-      <texPath>TurretWallMount</texPath>
+      <texPath>RE_TurretWallMount</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(0.8,0.8)</drawSize>
       <drawOffsetNorth>(0,0,0.325)</drawOffsetNorth>
@@ -21,7 +21,7 @@
         <offset>(0,0,0)</offset>
       </shadowData>
     </graphicData>
-    <uiIconPath>IconTaserTurret</uiIconPath>
+    <uiIconPath>RE_IconTaserTurret</uiIconPath>
     <uiIconScale>1</uiIconScale>
     <minifiedDef>MinifiedThing</minifiedDef>
     <altitudeLayer>BuildingOnTop</altitudeLayer>
@@ -89,7 +89,7 @@
     <label>taser turret gun</label>
     <description>A simple automatic taser gun made to be mounted on a wall turret.</description>
     <graphicData>
-      <texPath>TaserTurret</texPath>
+      <texPath>RE_TaserTurret</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <statBases>
