@@ -16,6 +16,9 @@
       <li>ShortShots</li>
       <li>PumpShotgun</li>
     </weaponTags>
+    <researchPrerequisites>
+      <li>VWE_NonLethal</li>
+    </researchPrerequisites>
     <statBases>
       <WorkToMake>12000</WorkToMake>
       <Mass>3.4</Mass>
